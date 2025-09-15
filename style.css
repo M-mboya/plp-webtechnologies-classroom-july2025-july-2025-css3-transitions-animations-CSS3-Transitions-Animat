@@ -1,0 +1,62 @@
+/* ---------- General Styling ---------- */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+h1 {
+  color: #444;
+}
+
+/* ---------- Part 1: CSS Transitions & Animations ---------- */
+.btn-hover {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease; /* smooth hover */
+}
+
+.btn-hover:hover {
+  background: #0056b3;
+  transform: scale(1.1);
+}
+
+/* Fade-in/out box */
+.fade-box {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  background: coral;
+  animation: fadeSlide 3s infinite alternate;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-20px);
+  }
+}
+
+/* ---------- Part 3: Animated Box triggered by JS ---------- */
+#animated-box {
+  width: 100px;
+  height: 100px;
+  background: limegreen;
+  margin: 20px auto;
+  transition: transform 0.6s ease, background 0.6s ease;
+}
+
+/* This class will be added/removed via JS */
+.animate {
+  transform: rotate(360deg) scale(1.2);
+  background: gold;
+}
